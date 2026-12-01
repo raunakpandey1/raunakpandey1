@@ -8,10 +8,12 @@
 
 ## 🌱 Open source contributions
 
-**5 merged PRs** across Spring Boot, React Spectrum, Microsoft's language server tooling, and LiteLLM.
+**7 merged PRs across 6 projects** — Spring Boot, React Spectrum, Microsoft's language server tooling, LiteLLM, LanceDB, and Braintrust.
 
 | Project | Contribution | Merged PR |
 | :--- | :--- | :---: |
+| **[Braintrust Python SDK](https://github.com/braintrustdata/braintrust-sdk-python)** | Preserved Git commit and branch metadata for repository paths with trailing spaces. | [#1210](https://github.com/braintrustdata/braintrust-sdk-python/pull/1210) |
+| **[LanceDB](https://github.com/lancedb/lancedb)** | Skipped null text in Jina reranking while preserving result mapping and scores. | [#5296](https://github.com/lancedb/lancedb/pull/5296) |
 | **[Spring Boot](https://github.com/spring-projects/spring-boot)** | Fixed overflow when converting large Java `Duration` values to microseconds. Targeted for **4.0.10**. | [#52557](https://github.com/spring-projects/spring-boot/pull/52557) |
 | **[Spring Boot](https://github.com/spring-projects/spring-boot)** | Encoded PostgreSQL database names correctly in Docker Compose JDBC URLs. | [#52625](https://github.com/spring-projects/spring-boot/pull/52625) |
 | **[Adobe React Spectrum](https://github.com/adobe/react-spectrum)** | Fixed stale React tree state when parent keys are `0` or an empty string. | [#10908](https://github.com/adobe/react-spectrum/pull/10908) |
