@@ -8,14 +8,16 @@
 
 ## 🌱 Open source contributions
 
-**9 merged PRs across 7 projects** — Spring Boot, React Spectrum, Microsoft's language server tooling, LiteLLM, LanceDB, Braintrust, and Dify.
+**11 merged PRs across 9 projects** — Spring Boot, React Spectrum, Microsoft's language server tooling, LiteLLM, LanceDB, Braintrust, Dify, PostHog, and Stagehand.
 
 | Project | Contribution | Merged PR |
 | :--- | :--- | :---: |
 | **[Dify](https://github.com/langgenius/dify)** | Rejected malformed evaluation CSV uploads that could silently combine multiple rows. | [#47565](https://github.com/langgenius/dify/pull/47565) |
 | **[Spring Boot](https://github.com/spring-projects/spring-boot)** | Fixed stack trace truncation at the configured maximum length, including exact fits and short limits. | [#52992](https://github.com/spring-projects/spring-boot/pull/52992) |
+| **[PostHog](https://github.com/PostHog/posthog)** | Preserved embedded Anthropic tool calls in browser and server traces when the top-level call list was empty. | [#145657](https://github.com/PostHog/posthog/pull/145657) (from [#144339](https://github.com/PostHog/posthog/pull/144339)) |
 | **[Braintrust Python SDK](https://github.com/braintrustdata/braintrust-sdk-python)** | Preserved Git commit and branch metadata for repository paths with trailing spaces. | [#1210](https://github.com/braintrustdata/braintrust-sdk-python/pull/1210) |
 | **[LanceDB](https://github.com/lancedb/lancedb)** | Skipped null text in Jina reranking while preserving result mapping and scores. | [#5296](https://github.com/lancedb/lancedb/pull/5296) |
+| **[Stagehand](https://github.com/browserbase/stagehand)** | Fixed `browse open` for bare bracketed IPv6 addresses by applying the correct HTTP or HTTPS scheme. | [#3586](https://github.com/browserbase/stagehand/pull/3586) (from [#3583](https://github.com/browserbase/stagehand/pull/3583)) |
 | **[Spring Boot](https://github.com/spring-projects/spring-boot)** | Fixed overflow when converting large Java `Duration` values to microseconds. Targeted for **4.0.10**. | [#52557](https://github.com/spring-projects/spring-boot/pull/52557) |
 | **[Spring Boot](https://github.com/spring-projects/spring-boot)** | Encoded PostgreSQL database names correctly in Docker Compose JDBC URLs. | [#52625](https://github.com/spring-projects/spring-boot/pull/52625) |
 | **[Adobe React Spectrum](https://github.com/adobe/react-spectrum)** | Fixed stale React tree state when parent keys are `0` or an empty string. | [#10908](https://github.com/adobe/react-spectrum/pull/10908) |
