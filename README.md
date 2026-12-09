@@ -8,10 +8,11 @@
 
 ## 🌱 Open source contributions
 
-**11 merged PRs across 9 projects** — Spring Boot, React Spectrum, Microsoft's language server tooling, LiteLLM, LanceDB, Braintrust, Dify, PostHog, and Stagehand.
+**12 merged PRs across 10 projects** — Spring Boot, React Spectrum, Microsoft's language server tooling, LiteLLM, LanceDB, Braintrust, Dify, PostHog, Stagehand, and SkyPilot.
 
 | Project | Contribution | Merged PR |
 | :--- | :--- | :---: |
+| **[SkyPilot](https://github.com/skypilot-org/skypilot)** | Fixed overlapping job log link rules so each dashboard label uses its first matching URL. | [#11545](https://github.com/skypilot-org/skypilot/pull/11545) |
 | **[Dify](https://github.com/langgenius/dify)** | Rejected malformed evaluation CSV uploads that could silently combine multiple rows. | [#47565](https://github.com/langgenius/dify/pull/47565) |
 | **[Spring Boot](https://github.com/spring-projects/spring-boot)** | Fixed stack trace truncation at the configured maximum length, including exact fits and short limits. | [#52992](https://github.com/spring-projects/spring-boot/pull/52992) |
 | **[PostHog](https://github.com/PostHog/posthog)** | Preserved embedded Anthropic tool calls in browser and server traces when the top-level call list was empty. | [#145657](https://github.com/PostHog/posthog/pull/145657) (from [#144339](https://github.com/PostHog/posthog/pull/144339)) |
