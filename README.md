@@ -73,6 +73,7 @@ At Classavo I work on a live classroom platform that grew very fast in 2026 (the
 | Project | What it is |
 |---|---|
 | **[GoingOnce](https://github.com/raunakpandey1/goingonce)** | Hackathon-winning platform where four AI agents match car buyers to unsold inventory, write condition reports, negotiate, and close deals — with a human approving every step |
+| **[PairPrep](https://pairprepmock.vercel.app/)** · [code](https://github.com/raunakpandey1/pairprep) | Open-source mock coding interview platform with shared editing, a built-in problem bank, and room links for practicing together — no account needed to start |
 | **[PatchPilot](https://github.com/raunakpandey1/PatchPilot)** | An AI agent that reads an unfamiliar open-source codebase, finds real issues, and writes working fixes for them |
 | **[Medstore](https://medstore.onrender.com/)** · [code](https://github.com/raunakpandey1/Medstore-mern) | A medicine delivery store I built and launched during COVID-19. Did **200K+ INR in sales** and still serves **50+ users** years later |
 | **[Skeleton Joint Inpainting](https://github.com/raunakpandey1/Human_Skeleton_Joint_Inpainting_With_DDIM)** | Given a body pose with missing joints, this model reconstructs the ones that are hidden |
